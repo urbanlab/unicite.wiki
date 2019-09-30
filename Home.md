@@ -1,0 +1,28 @@
+Bienvenue sur le wiki Unicité ! 
+
+# Matériel 
+PC, écran, clavier, souris,
+Kit nucleus VR complet 
+ deux détecteurs, casque VR + deux manettes + un boitier (scotché au pc)
+
+
+## Mise en place 
+Cf photo + mise en place Vive avec le casque VR, les deux manettes et le détecteur 
+
+Démarrer Steam VR
+(screenshot steamVR)
+1. brancher le casque, vérifier que l'icone est vert
+2. positionner les capteurs, les alimenter. Attendre que les 2 icones soient verts (le casque doit etre entre les 2 capteurs)
+3. prendre les manettes dans les mains, appuyer sur le bouton, attendre l'allumage des icones
+4. A ce stade, on voit un environnement virtuel vide (gris blanc) dans le casque et les 2 manettes
+
+Compte Steam : 
+erasmeurbanlab
+
+
+Clos jouve
+Pour avancer : Gachette gauche ( = sans sabre laser)
+Pour sauter (attention au motion sickness) : cliquer sur le rond de la manette gauche
+Pour activer les points d'intéret : Pointer avec le laser + cliquer sur la gachette
+Faire apparaitre le menu : appuyer sur rond du laser, puis pointer un item du menu
+Ajouter un item dans l'espace public : glisser déposer du menu vers l'espace 3D  
