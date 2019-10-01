@@ -2,8 +2,11 @@ Bienvenue sur le wiki Unicité !
 
 # Matériel 
 PC, écran, clavier, souris,
-Kit nucleus VR complet 
- deux détecteurs, casque VR + deux manettes + un boitier (scotché au pc)
+Kit nucleus VR complet :
+*  deux détecteurs
+* casque VR 
+* deux manettes 
+* un boitier (scotché au pc)
 
 
 ## Mise en place 
