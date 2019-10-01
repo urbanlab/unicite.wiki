@@ -3,10 +3,14 @@ Bienvenue sur le wiki Unicité !
 # Matériel 
 PC, écran, clavier, souris,
 Kit nucleus VR complet :
-*  deux détecteurs
+* deux détecteurs
 * casque VR 
 * deux manettes 
 * un boitier (scotché au pc)
+
+## Pré-requis d'installation
+- installer Steam et créer un compte ou se connecter
+- télécharger SteamVR qui fera office de driver pour le casque (retrouver la procédure [ici](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=25&cad=rja&uact=8&ved=2ahUKEwiFgdenkfvkAhUQ6RoKHbUpATgQFjAYegQIBBAB&url=https%3A%2F%2Fsteamcommunity.com%2Fsharedfiles%2Ffiledetails%2F%3Fid%3D429531229%26searchtext%3DSearch%2BSteamVR%2BGuides&usg=AOvVaw3LVakZE4Kq-P-DwrMpoddz))
 
 
 ## Mise en place 
@@ -19,13 +23,20 @@ Démarrer Steam VR
 3. prendre les manettes dans les mains, appuyer sur le bouton, attendre l'allumage des icones
 4. A ce stade, on voit un environnement virtuel vide (gris blanc) dans le casque et les 2 manettes
 
-Compte Steam : 
+Compte Steam :
 erasmeurbanlab
 
+Utilisation du monde virtuel
+-----------------------------
+* Pour avancer : Gachette gauche ( = sans sabre laser)
+* Pour sauter (attention au motion sickness) : cliquer sur le rond de la manette gauche
+* Pour activer les points d'intéret : Pointer avec le laser + cliquer sur la gachette
+* Faire apparaitre le menu : appuyer sur rond du laser, puis pointer un item du menu
+* Ajouter un item dans l'espace public : glisser déposer du menu vers l'espace 3D  
 
-Clos jouve
-Pour avancer : Gachette gauche ( = sans sabre laser)
-Pour sauter (attention au motion sickness) : cliquer sur le rond de la manette gauche
-Pour activer les points d'intéret : Pointer avec le laser + cliquer sur la gachette
-Faire apparaitre le menu : appuyer sur rond du laser, puis pointer un item du menu
-Ajouter un item dans l'espace public : glisser déposer du menu vers l'espace 3D  
+4 environnements disponibles :
+------------------------------
+Clos jouve,
+Saint-fons (quartier clochettes) - 2 versions
+Proto : Engagement citoyen, Square croix rousse (espace modulable, les éléments du square sont modifiables et interchangeables)
+ISS
