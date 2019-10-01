@@ -22,7 +22,8 @@ Démarrer Steam VR
 2. positionner les capteurs, les alimenter. Attendre que les 2 icones soient verts (le casque doit etre entre les 2 capteurs)
 3. prendre les manettes dans les mains, appuyer sur le bouton, attendre l'allumage des icones
 4. A ce stade, on voit un environnement virtuel vide (gris blanc) dans le casque et les 2 manettes
-Sur l'appication Nucleus VR tous les voyants doivent être au vert comme sur la photo ci dessous : 
+Sur l'appication Nucleus VR tous les voyants doivent être au vert comme sur la photo ci dessous :
+ 
 [![nucleus.png](https://i.postimg.cc/MpCdBWGB/nucleus.png)](https://postimg.cc/RWT75xKC)
 
 Compte Steam :
