@@ -1,12 +1,14 @@
 Bienvenue sur le wiki Unicité ! 
 
 # Matériel 
-PC, écran, clavier, souris,
-Kit nucleus VR complet :
-* deux détecteurs
-* casque VR 
-* deux manettes 
-* un boitier (scotché au pc)
+PC (recommandations [Vive](https://www.vive.com/fr/ready/)), écran, clavier, souris.
+
+
+Kit HTC Vive complet :
+* 2 détecteurs
+* 1 casque 
+* 2 manettes 
+* 1 boitier (normalement scotché au pc)
 
 ## Pré-requis d'installation
 - installer Steam et créer un compte ou se connecter
@@ -14,9 +16,13 @@ Kit nucleus VR complet :
 
 
 ## Mise en place
-Pour le boitier Nucleus : d'une part le brancher en HDMi à la tour ainsi qu'en USB. L'alimenter et le brancher de l'autre coté avec les trois cables le reliant au casque. Les branchements finaux du boitier doivent être les suivants: 
-
+Pour le boitier HTC Vive : d'une part le brancher en HDMi à la tour ainsi qu'en USB.
+L'alimenter et le brancher de l'autre coté avec les trois cables le reliant au casque. 
+Les branchements finaux du boitier doivent être les suivants: 
 [![IMG-20190930-173256754.jpg](https://i.postimg.cc/prS11KPG/IMG-20190930-173256754.jpg)](https://postimg.cc/1VpH8nnw)
+
+Attention aux branchements HDMI qui ne sont pas interchangeable
+[![IMG-20190930-170624.jpg](https://i.postimg.cc/nzSCghgS/IMG-20190930-170624.jpg)](https://postimg.cc/xJHfbn0L)
 
 Démarrer Steam VR
 (screenshot steamVR)
