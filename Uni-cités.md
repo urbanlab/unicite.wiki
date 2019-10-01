@@ -1,4 +1,5 @@
 Bienvenue sur le wiki Unicité ! 
+
 Ce projet utilise la VR pour organiser une concertation publique autour de l'aménagement d'un lieu. Il est ainsi possible de visiter différentes versions d'un même lieu mais avec des aménagements différents (Erasme - Proto) ou d'aménager soit même un lieu en y ajoutant des éléments ou des commentaires (tous les projets). 
 
 
