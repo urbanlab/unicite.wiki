@@ -13,8 +13,10 @@ Kit nucleus VR complet :
 - télécharger SteamVR qui fera office de driver pour le casque (retrouver la procédure [ici](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=25&cad=rja&uact=8&ved=2ahUKEwiFgdenkfvkAhUQ6RoKHbUpATgQFjAYegQIBBAB&url=https%3A%2F%2Fsteamcommunity.com%2Fsharedfiles%2Ffiledetails%2F%3Fid%3D429531229%26searchtext%3DSearch%2BSteamVR%2BGuides&usg=AOvVaw3LVakZE4Kq-P-DwrMpoddz))
 
 
-## Mise en place 
-Cf photo + mise en place Vive avec le casque VR, les deux manettes et le détecteur 
+## Mise en place
+Pour le boitier Nucleus : d'une part le brancher en HDMi à la tour ainsi qu'en USB. L'alimenter et le brancher de l'autre coté avec les trois cables le reliant au casque. Les branchements finaux du boitier doivent être les suivants: 
+
+[![IMG-20190930-173256754.jpg](https://i.postimg.cc/prS11KPG/IMG-20190930-173256754.jpg)](https://postimg.cc/1VpH8nnw)
 
 Démarrer Steam VR
 (screenshot steamVR)
