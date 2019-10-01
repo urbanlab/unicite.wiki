@@ -1,4 +1,6 @@
 Bienvenue sur le wiki Unicité ! 
+Ce projet utilise la VR pour organiser une concertation publique autour de l'aménagement d'un lieu. Il est ainsi possible de visiter différentes versions d'un même lieu mais avec des aménagements différents (Erasme - Proto) ou d'aménager soit même un lieu en y ajoutant des éléments ou des commentaires (tous les projets). 
+
 
 # Matériel 
 PC (recommandations [Vive](https://www.vive.com/fr/ready/)), écran, clavier, souris.
@@ -24,7 +26,7 @@ Les branchements finaux du boitier doivent être les suivants:
 Attention aux branchements HDMI qui ne sont pas interchangeable
 [![IMG-20190930-170624.jpg](https://i.postimg.cc/nzSCghgS/IMG-20190930-170624.jpg)](https://postimg.cc/xJHfbn0L)
 
-Démarrer Steam VR
+**Démarrer Steam VR**
 (screenshot steamVR)
 1. brancher le casque, vérifier que l'icone est vert
 2. positionner les capteurs, les alimenter. Attendre que les 2 icones soient verts (le casque doit etre entre les 2 capteurs)
@@ -48,6 +50,8 @@ Utilisation du monde virtuel
 4 environnements disponibles :
 ------------------------------
 Clos jouve,
+
 Saint-fons (quartier clochettes) - 2 versions
+
 Proto : Engagement citoyen, Square croix rousse (espace modulable, les éléments du square sont modifiables et interchangeables)
 ISS
