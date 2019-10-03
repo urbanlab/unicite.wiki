@@ -29,7 +29,7 @@ Les branchements finaux du boitier doivent être les suivants:
 ![Image des branchements](https://photos.erasme.org/images/2019/10/03/68747470733a2f2f692e706f7374696d672e63632f70725331314b50472f494d472d32303139303933302d3137333235363735342e6a7067.md.jpg)
 
 Attention aux branchements HDMI qui ne sont pas interchangeable
-[![IMG-20190930-170624.jpg](https://i.postimg.cc/nzSCghgS/IMG-20190930-170624.jpg)](https://postimg.cc/xJHfbn0L)
+![Branchements HDMI](https://photos.erasme.org/images/2019/10/03/68747470733a2f2f692e706f7374696d672e63632f6e7a5343676867532f494d472d32303139303933302d3137303632342e6a7067.md.jpg)
 
 **Démarrer Steam VR**
 (screenshot steamVR)
@@ -39,7 +39,7 @@ Attention aux branchements HDMI qui ne sont pas interchangeable
 4. A ce stade, on voit un environnement virtuel vide (gris blanc) dans le casque et les 2 manettes
 Sur l'appication Nucleus VR tous les voyants doivent être au vert comme sur la photo ci dessous :
  
-[![nucleus.png](https://i.postimg.cc/MpCdBWGB/nucleus.png)](https://postimg.cc/RWT75xKC)
+![SteamVR OK](https://photos.erasme.org/images/2019/10/03/68747470733a2f2f692e706f7374696d672e63632f4d704364425747422f6e75636c6575732e706e67.png)
 
 Compte Steam :
 erasmeurbanlab
