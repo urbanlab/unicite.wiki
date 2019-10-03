@@ -2,6 +2,7 @@ Bienvenue sur le wiki Unicité !
 
 Ce projet utilise la VR pour organiser une concertation publique autour de l'aménagement d'un lieu. Il est ainsi possible de visiter différentes versions d'un même lieu mais avec des aménagements différents (Erasme - Proto) ou d'aménager soit même un lieu en y ajoutant des éléments ou des commentaires (tous les projets). 
 
+[Vidéo de présentation ](https://vimeo.com/246937508)
 
 # Matériel 
 PC (recommandations [Vive](https://www.vive.com/fr/ready/)), écran, clavier, souris.
@@ -13,13 +14,15 @@ Kit HTC Vive complet :
 * 2 manettes 
 * 1 boitier (normalement scotché au pc)
 
+![LD0003673351_2.jpg](https://photos.erasme.org/images/2019/10/03/LD0003673351_2.jpg)
+
 ## Pré-requis d'installation
 - installer Steam et créer un compte ou se connecter
 - télécharger SteamVR qui fera office de driver pour le casque (retrouver la procédure [ici](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=25&cad=rja&uact=8&ved=2ahUKEwiFgdenkfvkAhUQ6RoKHbUpATgQFjAYegQIBBAB&url=https%3A%2F%2Fsteamcommunity.com%2Fsharedfiles%2Ffiledetails%2F%3Fid%3D429531229%26searchtext%3DSearch%2BSteamVR%2BGuides&usg=AOvVaw3LVakZE4Kq-P-DwrMpoddz))
 
 
 ## Mise en place
-Pour le boitier HTC Vive : d'une part le brancher en HDMi à la tour ainsi qu'en USB.
+Pour le boitier HTC Vive : d'une part le brancher en HDMI à la tour ainsi qu'en USB.
 L'alimenter et le brancher de l'autre coté avec les trois cables le reliant au casque. 
 Les branchements finaux du boitier doivent être les suivants: 
 [![IMG-20190930-173256754.jpg](https://i.postimg.cc/prS11KPG/IMG-20190930-173256754.jpg)](https://postimg.cc/1VpH8nnw)
@@ -29,7 +32,7 @@ Attention aux branchements HDMI qui ne sont pas interchangeable
 
 **Démarrer Steam VR**
 (screenshot steamVR)
-1. brancher le casque, vérifier que l'icone est vert
+1. brancher le casque, vérifier que l'icone est verte
 2. positionner les capteurs, les alimenter. Attendre que les 2 icones soient verts (le casque doit etre entre les 2 capteurs)
 3. prendre les manettes dans les mains, appuyer sur le bouton, attendre l'allumage des icones
 4. A ce stade, on voit un environnement virtuel vide (gris blanc) dans le casque et les 2 manettes
@@ -48,11 +51,12 @@ Utilisation du monde virtuel
 * Faire apparaitre le menu : appuyer sur rond du laser, puis pointer un item du menu
 * Ajouter un item dans l'espace public : glisser déposer du menu vers l'espace 3D  
 
-4 environnements disponibles :
+5 environnements disponibles :
 ------------------------------
 Clos jouve,
 
 Saint-fons (quartier clochettes) - 2 versions
 
 Proto : Engagement citoyen, Square croix rousse (espace modulable, les éléments du square sont modifiables et interchangeables)
+
 ISS
