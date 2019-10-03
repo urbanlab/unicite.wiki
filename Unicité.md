@@ -25,6 +25,7 @@ Kit HTC Vive complet :
 Pour le boitier HTC Vive : d'une part le brancher en HDMI à la tour ainsi qu'en USB.
 L'alimenter et le brancher de l'autre coté avec les trois cables le reliant au casque. 
 Les branchements finaux du boitier doivent être les suivants: 
+
 ![Image des branchements](https://photos.erasme.org/image/TlS3)
 
 Attention aux branchements HDMI qui ne sont pas interchangeable
