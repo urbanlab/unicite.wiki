@@ -17,7 +17,7 @@ Kit HTC Vive complet :
 ![LD0003673351_2.jpg](https://photos.erasme.org/images/2019/10/03/LD0003673351_2.jpg)
 
 ## Pré-requis d'installation
-- installer Steam et créer un compte ou se connecter
+- installer Steam ([installation](https://store.steampowered.com/about/?l=french)) et créer un compte ou se connecter
 - télécharger SteamVR qui fera office de driver pour le casque (retrouver la procédure [ici](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=25&cad=rja&uact=8&ved=2ahUKEwiFgdenkfvkAhUQ6RoKHbUpATgQFjAYegQIBBAB&url=https%3A%2F%2Fsteamcommunity.com%2Fsharedfiles%2Ffiledetails%2F%3Fid%3D429531229%26searchtext%3DSearch%2BSteamVR%2BGuides&usg=AOvVaw3LVakZE4Kq-P-DwrMpoddz))
 
 
@@ -25,7 +25,7 @@ Kit HTC Vive complet :
 Pour le boitier HTC Vive : d'une part le brancher en HDMI à la tour ainsi qu'en USB.
 L'alimenter et le brancher de l'autre coté avec les trois cables le reliant au casque. 
 Les branchements finaux du boitier doivent être les suivants: 
-[![IMG-20190930-173256754.jpg](https://i.postimg.cc/prS11KPG/IMG-20190930-173256754.jpg)](https://postimg.cc/1VpH8nnw)
+![Image des branchements](https://photos.erasme.org/image/TlS3)
 
 Attention aux branchements HDMI qui ne sont pas interchangeable
 [![IMG-20190930-170624.jpg](https://i.postimg.cc/nzSCghgS/IMG-20190930-170624.jpg)](https://postimg.cc/xJHfbn0L)
