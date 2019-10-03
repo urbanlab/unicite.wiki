@@ -17,7 +17,7 @@ Kit HTC Vive complet :
 ![LD0003673351_2.jpg](https://photos.erasme.org/images/2019/10/03/LD0003673351_2.jpg)
 
 ## Pré-requis d'installation
-- installer Steam ([installation](https://store.steampowered.com/about/?l=french)) et créer un compte ou se connecter
+- installer Steam ([installation](https://store.steampowered.com/about/?l=french)) et créer un compte ou se connecter (Compte Steam : erasmeurbanlab) 
 - télécharger SteamVR qui fera office de driver pour le casque (retrouver la procédure [ici](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=25&cad=rja&uact=8&ved=2ahUKEwiFgdenkfvkAhUQ6RoKHbUpATgQFjAYegQIBBAB&url=https%3A%2F%2Fsteamcommunity.com%2Fsharedfiles%2Ffiledetails%2F%3Fid%3D429531229%26searchtext%3DSearch%2BSteamVR%2BGuides&usg=AOvVaw3LVakZE4Kq-P-DwrMpoddz))
 
 
@@ -41,8 +41,6 @@ Sur l'appication Nucleus VR tous les voyants doivent être au vert comme sur la 
  
 ![SteamVR OK](https://photos.erasme.org/images/2019/10/03/68747470733a2f2f692e706f7374696d672e63632f4d704364425747422f6e75636c6575732e706e67.png)
 
-Compte Steam :
-erasmeurbanlab
 
 Utilisation du monde virtuel
 -----------------------------
