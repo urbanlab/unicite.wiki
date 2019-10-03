@@ -26,7 +26,7 @@ Pour le boitier HTC Vive : d'une part le brancher en HDMI à la tour ainsi qu'en
 L'alimenter et le brancher de l'autre coté avec les trois cables le reliant au casque. 
 Les branchements finaux du boitier doivent être les suivants: 
 
-![Image des branchements](https://photos.erasme.org/image/TlS3)
+![Image des branchements](https://photos.erasme.org/images/2019/10/03/68747470733a2f2f692e706f7374696d672e63632f70725331314b50472f494d472d32303139303933302d3137333235363735342e6a7067.md.jpg)
 
 Attention aux branchements HDMI qui ne sont pas interchangeable
 [![IMG-20190930-170624.jpg](https://i.postimg.cc/nzSCghgS/IMG-20190930-170624.jpg)](https://postimg.cc/xJHfbn0L)
